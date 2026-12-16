@@ -97,7 +97,7 @@
         
         <div class="header">
             <h1>Gizlilik Politikası</h1>
-            <p class="last-updated">Son Güncelleme: 6 Ekim 2026</p>
+            <p class="last-updated">Son Güncelleme: 17 Aralık 2026</p>
         </div>
 
         <h2>1. Giriş</h2>
@@ -118,10 +118,10 @@
         <p>Ödeme işlemleri Apple App Store üzerinden yürütülür. TuningBox kredi kartı numarası gibi ödeme kartı bilgilerinizi doğrudan almaz. Abonelik / satın alma yetkilendirmesini yönetmek için RevenueCat kullanılabilir. Ücretli erişimi sağlamak amacıyla satın alma veya abonelik durumu ve ilgili yetkilendirme bilgileri işlenebilir. Kredi bakiyesi ve kredi kullanımına ilişkin kayıtlar da hizmeti işletmek için işlenebilir.</p>
 
         <h3>2.5. Ürün Analitiği</h3>
-        <p>Uygulamanın nasıl kullanıldığını anlamak ve ürünü iyileştirmek için sınırlı ürün / kullanım olayları kaydedebiliriz (örneğin uygulama açılışı, efekt görüntüleme, üretim başlatma / sonuç, paywall veya satın alma akışıyla ilgili olaylar). Bu olaylar reklam ağı izlemesi değildir. Hassas içerikler (örneğin e-posta, parola, ham istem metni veya görüntü dosyası içeriği) ürün analitikleri için kasıtlı olarak toplanmaz.</p>
+        <p>TuningBox’ı geliştirmek için uygulama açılışı, efekt seçimi, üretim sonucu, abonelik ekranının görüntülenmesi ve satın alma adımları gibi olayları kendi sunucularımızda kaydederiz. Bu kayıtlar hesap veya oturum kimliği, olay zamanı, platform ve uygulama sürümüyle ilişkilendirilebilir. Ürün analitiği için fotoğraf dosyalarını, ham istem metinlerini veya parolaları toplamayı amaçlamayız. Reklam ölçümü için paylaşılan verileri 2.9 bölümünde açıklıyoruz.</p>
 
         <h3>2.6. Hata ve Çökme Tanılama (Sentry)</h3>
-        <p>Uygulama kararlılığını izlemek ve teknik sorunları gidermek için Sentry üzerinden çökme / hata tanılama bilgileri işlenebilir. Bunlar teknik tanılama verileridir (örneğin hata mesajları, cihaz / uygulama sürümü ve benzeri teknik bağlam). Tanılama bağlamında kullanıcı kimliği gibi opaktan tanımlayıcılar bağlanabilir.</p>
+        <p>Uygulama kararlılığını izlemek ve teknik sorunları gidermek için Sentry üzerinden çökme / hata tanılama bilgileri işlenebilir. Bunlar teknik tanılama verileridir (örneğin hata mesajları, cihaz / uygulama sürümü ve benzeri teknik bağlam). Tanılama bağlamında kullanıcı kimliği gibi teknik tanımlayıcılar bağlanabilir.</p>
 
         <h3>2.7. Bildirimler</h3>
         <p>Anlık bildirimler isteğe bağlıdır. İzin, uygulama veya iOS sistem istemleri üzerinden talep edilir. Bildirim göndermek için cihaz / push belirteci (token) işlenebilir. Bildirimleri cihaz ayarlarından veya uygulama içi bildirim tercihlerinden kapatabilirsiniz.</p>
@@ -129,12 +129,18 @@
         <h3>2.8. Cihaz ve Teknik Bilgiler</h3>
         <p>Hizmeti işletmek için cihaz türü, işletim sistemi, uygulama sürümü, platform ve benzeri teknik bilgiler işlenebilir.</p>
 
+        <h3>2.9. Meta ile reklam ölçümü</h3>
+        <p>iOS için TuningBox 1.0.2 sürümünden itibaren, reklamlarımızın uygulama kurulumlarına, açılışlara ve satın almalara nasıl katkıda bulunduğunu ölçmek için Meta ile çalışıyoruz. Meta SDK, kurulum ve oturum etkinliği bilgilerini Meta’ya iletebilir. RevenueCat, satın alma ve abonelik olaylarını (örneğin abonelik başlangıcı ve yenileme), ürün bilgilerini, tutarı ve para birimini Meta’ya iletebilir.</p>
+        <p>Takibe izin verdiğinizde cihazınızın reklam kimliği (IDFA) ve Meta SDK’nın oluşturduğu uygulama tanımlayıcısı gibi bilgiler bu olayları Meta’daki reklam etkileşimlerinizle eşleştirmek için kullanılabilir. Bu eşleştirme, farklı şirketlerin uygulama ve sitelerinden gelen verilerin reklam ölçümü amacıyla ilişkilendirilmesini içerebilir.</p>
+        <p>Takip iznini reddedebilir veya daha sonra iPhone’unuzda <strong>Ayarlar → Gizlilik ve Güvenlik → Takip → TuningBox</strong> yolundan değiştirebilirsiniz. Takip izni vermeden de üretim ve abonelik özelliklerini kullanabilirsiniz. Bu tercih, satın alma haklarınızı yönetmek ve hizmeti sunmak için gereken kayıtların tutulmasını engellemez.</p>
+
         <h2>3. Bilgilerin Kullanım Amaçları</h2>
         <ul>
             <li>AI görsel / video üretim hizmetlerini sunmak</li>
             <li>Hesap, kredi ve abonelik erişimini yönetmek</li>
             <li>Uygulama işlevselliğini ve güvenilirliğini sağlamak</li>
             <li>Ürün kullanımını anlamak ve deneyimi iyileştirmek</li>
+            <li>TuningBox reklamlarının performansını ölçmek</li>
             <li>Hataları tespit etmek ve teknik sorunları gidermek</li>
             <li>İsteğe bağlı bildirimleri iletmek</li>
             <li>Destek taleplerine yanıt vermek</li>
@@ -143,13 +149,14 @@
         <h2>4. Üçüncü Taraf Hizmetler</h2>
         <p>Hizmeti sağlamak için aşağıdaki türde üçüncü taraf hizmetler kullanılabilir:</p>
         <ul>
-            <li><strong>AI / üretim sağlayıcıları</strong>: Yüklediğiniz içerik, seçilen üretim işlemini gerçekleştirmek üzere üçüncü taraf AI hizmet sağlayıcıları tarafından işlenebilir.</li>
-            <li><strong>RevenueCat</strong>: Abonelik ve satın alma yetkilendirme yönetimi.</li>
+            <li>Seçtiğiniz efekti oluşturmak için yüklediğiniz içeriği Wiro gibi üçüncü taraf yapay zekâ hizmet sağlayıcılarına iletebiliriz.</li>
+            <li><strong>RevenueCat</strong> satın alma ve abonelik haklarını yönetir ve 2.9 bölümünde açıklanan reklam ölçümüne aracılık eder.</li>
+            <li><strong>Meta</strong> uygulama etkinliklerini ve dönüşümleri reklam ölçümü için işler.</li>
             <li><strong>Apple App Store</strong>: Ödeme ve abonelik işlemleri.</li>
             <li><strong>Sentry</strong>: Çökme / hata tanılaması.</li>
             <li><strong>Expo Push Notifications / APNs</strong>: İsteğe bağlı bildirim iletimi.</li>
         </ul>
-        <p>Bu hizmetlerin kendi gizlilik politikaları da geçerli olabilir. TuningBox şu anda reklam SDK’sı veya üçüncü taraf reklam ağı kullanmamaktadır.</p>
+        <p>Bu hizmetlerin kendi gizlilik politikaları da geçerli olabilir.</p>
 
         <h2>5. Saklama ve Güvenlik</h2>
         <p>Bilgileri, hizmeti sunmak, yasal yükümlülükleri yerine getirmek ve meşru işletme ihtiyaçlarını karşılamak için gerekli olduğu süre boyunca saklayabiliriz. Üretim içerikleri ve teknik kayıtlar, hesabınız, üretim geçmişiniz veya hizmet işletimi için gerekli olduğu ölçüde tutulabilir.</p>
@@ -167,7 +174,7 @@
 
         <h2>8. Bu Web Sitesi ve Mobil Uygulama</h2>
         <p>Bu gizlilik sayfası bir web sayfasında yayınlanır. Bu web sitesinin kendisi, bildiğimiz kadarıyla reklam veya analitik çerezleri kullanmak üzere tasarlanmamıştır.</p>
-        <p>Mobil Uygulama ise yukarıda açıklandığı gibi ürün analitikleri, Sentry tanılama verileri ve isteğe bağlı push bildirimleriyle ilgili teknik verileri işleyebilir. Bu, reklam amaçlı “tracking” (Apple’ın tanımladığı anlamda üçüncü taraf reklam izleme) ile aynı şey değildir.</p>
+        <p>Mobil uygulamadaki ürün analitiği, tanılama, bildirimler ve reklam ölçümü hakkında bilgi için 2.5–2.9 bölümlerine bakabilirsiniz.</p>
 
         <h2>9. Politika Değişiklikleri</h2>
         <p>Bu Gizlilik Politikasını zaman zaman güncelleyebiliriz. Güncel sürüm bu sayfada yayınlanır. Önemli değişikliklerde makul bildirim yöntemleri kullanılabilir.</p>
